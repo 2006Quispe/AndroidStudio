@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "136425340344",
+    "project_id": "reguistrdb",
+    "storage_bucket": "reguistrdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136425340344:android:78644e6219c296b80aa34d",
+        "android_client_info": {
+          "package_name": "com.example.reguistreclients"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOFNrbYRveEfk-P9EsVMcdNj40ff28ULU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">ReguistreClients</string>
+
+    <!-- ID de cliente web para Google Sign-In -->
+    <string name="default_web_client_id">
+        136425340344-7cm7hu70svckl62obm4dlsmjulbqhqh4.apps.googleusercontent.com
+    </string>
+
+</resources>
